@@ -1,0 +1,4 @@
+interface:
+  display_name: "NB Coding"
+  short_description: "Minimal confirmed coding workflow"
+  default_prompt: "Use $nb-codding to implement from a design document, or confirm a minimal plan before coding."
